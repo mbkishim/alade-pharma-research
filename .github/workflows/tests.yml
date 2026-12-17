@@ -18,3 +18,8 @@ jobs:
 
       - name: Run unit tests
         run: python -m unittest discover -v
+
+      - name: Test live oncology research
+        run: |
+          python trials.py "breast cancer" --limit 20 --output trials.csv
+          python -c "import csv; rows=list(csv.DictReader(open('trials.csv', encoding='utf-8-sig'))); assert rows, 'No studies returned'; print('Verified', len(rows), 'clinical trial records')"
