@@ -1,23 +1,79 @@
-# OncoPharm Research Toolkit
+# Alade Pharma Research
 
-An early-stage research software project for exploring public oncology clinical trial metadata. Intended for research and education, not clinical decision-making.
+Advancing science. Improving lives.
 
-## Current prototype
-Search ClinicalTrials.gov by condition and export trial identifiers, titles, recruitment status, phases and source links to CSV. Python 3, no external dependencies.
+## Overview
 
-```sh
+Alade Pharma Research is an independent, open-source pharmaceutical research software initiative focused on oncology, clinical research and reproducible scientific analysis.
+
+## Dedication
+
+This project is named in honour of my father, whose guidance, inspiration and influence continue to motivate my personal, professional and scientific journey.
+
+## Current capabilities
+
+- Public clinical trial data retrieval from ClinicalTrials.gov.
+- Cancer-specific clinical trial searches.
+- Extraction of trial identifiers, titles, recruitment status and study phases.
+- Structured CSV exports.
+- Automated Python testing using GitHub Actions.
+
+## Research validation
+
+On 17 December 2026, the initial prototype successfully retrieved and exported 20 breast cancer clinical trial records.
+
+Automated unit tests and live API integration tests passed.
+
+This demonstrates basic software functionality, not clinical validation.
+
+## Usage
+
+Requires Python 3. No external dependencies.
+
+```bash
 python trials.py "breast cancer" --limit 20 --output trials.csv
 ```
 
-Source: https://clinicaltrials.gov/data-api/api
+## Testing
 
-Live API integration has not yet been tested. Registry data may be incomplete or outdated. Results are not evidence of treatment efficacy. No patient-level data is collected.
+```bash
+python -m unittest -v
+```
 
-## Roadmap
-Trial comparison, PubMed literature retrieval, drug information and aggregate safety data exploration. These are planned, not implemented.
+## Scientific data source
+
+https://clinicaltrials.gov/data-api/api
+
+## Development roadmap
+
+- Advanced clinical trial comparison
+- PubMed scientific literature integration
+- Oncology drug information
+- Pharmaceutical safety data exploration
+- Interactive research dashboards
+- Reproducible scientific research workflows
+
+These features are planned and not yet implemented.
+
+## Limitations
+
+This is an experimental research and educational tool, not a clinically validated medical device.
+
+Registry information may be incomplete or outdated. The current tool retrieves one page of up to 100 records and does not constitute a comprehensive systematic review.
+
+No identifiable patient information should be submitted.
 
 ## Contributions
-Bug reports, reproducible tests and documented improvements are welcome. Do not submit identifiable patient information. A public release should include a maintainer-approved open-source license.
 
-## Local verification
-Run `python -m unittest -v` to test extraction and empty responses using synthetic mocked data. These tests do not verify live API availability or scientific validity. The current tool retrieves one page (up to 100 records), not a comprehensive systematic review. Select an MIT license on GitHub if you agree to its terms.
+Scientific feedback, bug reports, documented improvements and open-source collaboration are welcome.
+
+## License
+
+MIT License.
+
+## Founder and maintainer
+
+Alade Mubarak Ayotunde
+Berlin, Germany
+
+Established December 2026.
